@@ -89,13 +89,14 @@ export default function HomePage() {
         "Pasacalle por las principales calles de Huánuco con mensajes sobre la conservación ambiental y sostenibilidad",
       speaker: "P.A.P. de Ingeniería Ambiental",
       location: "Calles céntricas de Huánuco",
+      link: "placeholder",
     },
   ];
 
   const achievements = [
     {
       icon: <Award className="h-8 w-8 text-emerald-600" />,
-      title: "27 Años de Excelencia",
+      title: "17 Años de Excelencia",
       description: "Formando profesionales comprometidos con el medio ambiente",
     },
     {
@@ -115,6 +116,122 @@ export default function HomePage() {
     },
   ];
 
+  const pasacalleThemes = [];
+
+  const tiktokChallenges = [
+    {
+      title: "Eco-retos virales",
+      description:
+        "Reta a otros a hacer acciones verdes como evitar plásticos o plantar un árbol.",
+      theme: "Viral / Participativo",
+    },
+    {
+      title: "Antes y después ambiental",
+      description:
+        "Muestra una recuperación ambiental en casa, escuela o barrio.",
+      theme: "Visual / Creativo",
+    },
+    {
+      title: "Eco-mitos desenmascarados",
+      description: "Derriba mitos comunes sobre reciclaje, energía o consumo.",
+      theme: "Educativo / Informativo",
+    },
+    {
+      title: "Guardianes del planeta",
+      description:
+        "Crea un personaje ficticio que protege algún elemento natural (agua, suelo, fauna, etc.).",
+      theme: "Creativo / Lúdico",
+    },
+    {
+      title: "Mi legado ambiental",
+      description: "Muestra lo que haces hoy para dejar un mundo mejor.",
+      theme: "Reflexivo / Personal",
+    },
+    {
+      title: "Tecnología verde",
+      description:
+        "Enseña cómo la ciencia o tecnología puede ayudar al ambiente.",
+      theme: "Educativo / Innovador",
+    },
+    {
+      title: "Ecofails cotidianos",
+      description: "Parodia o dramatiza malas prácticas ambientales con humor.",
+      theme: "Crítico / Humorístico",
+    },
+    {
+      title: "Un minuto por el futuro",
+      description:
+        "Mensaje libre sobre el ambiente, cambio climático o sostenibilidad.",
+      theme: "Libre / Impactante",
+    },
+    {
+      title: "EcoTips para el día a día",
+      description: "Consejos sencillos para una vida más sostenible.",
+      theme: "Práctico / Educativo",
+    },
+    {
+      title: "Reciclaje con estilo",
+      description: "Crea arte o productos útiles a partir de reciclaje.",
+      theme: "Manual / Creativo",
+    },
+    {
+      title: "Moda sostenible",
+      description:
+        "Enseña cómo vestir cuidando el planeta (ropa de segunda, reciclada, etc.).",
+      theme: "Estético / Consciente",
+    },
+    {
+      title: "Huertos urbanos o caseros",
+      description: "Muestra cómo cultivas tus alimentos o plantas desde casa.",
+      theme: "Verde / Práctico",
+    },
+    {
+      title: "Un mensaje desde la naturaleza",
+      description:
+        "Haz hablar a un río, árbol o animal con un mensaje de alerta o esperanza.",
+      theme: "Personificación / Ético",
+    },
+    {
+      title: "Mini documentales caseros",
+      description:
+        "Cuenta en 60s una historia real de daño o recuperación ambiental en tu entorno.",
+      theme: "Testimonial / Impacto",
+    },
+    {
+      title: "Eco-canción o eco-rap",
+      description: "Crea una canción, rap o poema sobre el ambiente.",
+      theme: "Musical / Expresivo",
+    },
+    {
+      title: "Día sin residuos",
+      description: "Muestra cómo vives un día completo sin generar basura.",
+      theme: "Reto / Consciente",
+    },
+    {
+      title: "Tu ecohistoria personal",
+      description:
+        "Cuenta cómo comenzó tu interés o compromiso con el ambiente.",
+      theme: "Personal / Inspirador",
+    },
+    {
+      title: "Fake News ambientales",
+      description: "Expón noticias falsas sobre medio ambiente y desmiéntelas.",
+      theme: "Crítico / Informativo",
+    },
+    {
+      title: "Ecoarte en TikTok",
+      description:
+        "Expón una obra de arte ecológico que hayas creado (escultura, pintura, etc.).",
+      theme: "Estético / Reflexivo",
+    },
+    {
+      title: "El futuro que no queremos",
+      description:
+        "Muestra un escenario ambiental negativo si no cambiamos nuestros hábitos.",
+      theme: "Ficción / Crítica",
+    },
+  ];
+
   return (
     <div className="min-h-screen bg-gradient-to-br from-emerald-50 via-blue-50 to-green-50">
       {/* Header */}
@@ -129,7 +246,7 @@ export default function HomePage() {
                 <h1 className="text-xl font-bold text-emerald-800">
                   Ingeniería Ambiental
                 </h1>
-                <p className="text-sm text-emerald-600">27° Aniversario</p>
+                <p className="text-sm text-emerald-600">17° Aniversario</p>
               </div>
             </div>
 
@@ -182,14 +299,14 @@ export default function HomePage() {
               1-7 de Junio, 2025
             </Badge>
             <h1 className="text-5xl md:text-7xl font-bold text-emerald-900 mb-6 leading-tight">
-              27 Años Construyendo un
+              17 Años Construyendo un
               <span className="bg-gradient-to-r from-emerald-600 to-green-600 bg-clip-text text-transparent">
                 {" "}
                 Futuro Sostenible
               </span>
             </h1>
             <p className="text-xl text-emerald-700 mb-8 max-w-2xl mx-auto leading-relaxed">
-              Celebramos 27 años formando ingenieros ambientales comprometidos
+              Celebramos 17 años formando ingenieros ambientales comprometidos
               con la protección del planeta y el desarrollo sostenible.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -298,6 +415,18 @@ export default function HomePage() {
                       {activity.location}
                     </div>
                   </div>
+                  {/* {activity.link && (
+                    <div className="mt-4">
+                      <Link
+                        href={activity.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center text-emerald-600 hover:underline font-medium"
+                      >
+                        Más información
+                      </Link>
+                    </div>
+                  )} */}
                 </CardContent>
               </Card>
             ))}
@@ -362,6 +491,47 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      <div className="flex flex-col md:flex-row">
+        <section className="py-20 bg-white/80 backdrop-blur-sm md:flex-1">
+          <div className="container mx-auto px-4">
+        <div className="text-center mb-0">
+          <h2 className="text-4xl font-bold text-emerald-900 mb-4">
+            Desafíos TikTok
+          </h2>
+          <p className="text-xl text-emerald-700 max-w-2xl mx-auto mb-8">
+            Participa en nuestros retos virales y muestra tu compromiso con el
+            medio ambiente.
+          </p>
+          <Link
+            href="/tiktok"
+            className="inline-flex items-center rounded-md justify-center border bg-emerald-50 border-emerald-600 text-emerald-600 hover:bg-emerald-100 text-lg px-8 py-3 font-semibold transition-colors"
+          >
+            Ir a los Desafíos TikTok
+          </Link>
+        </div>
+          </div>
+        </section>
+
+        <section className="py-20 backdrop-blur-sm md:flex-1">
+          <div className="container mx-auto px-4">
+        <div className="text-center mb-0">
+          <h2 className="text-4xl font-bold text-emerald-900 mb-4">
+            Temáticas del Pasacalle
+          </h2>
+          <p className="text-xl text-emerald-700 max-w-2xl mx-auto mb-8">
+            Participa en nuestro pasacalle con temáticas que promueven la
+            conciencia ambiental y el cuidado del planeta.
+          </p>
+          <Link
+            href="/pasacalle"
+            className="inline-flex items-center rounded-md justify-center border bg-emerald-50 border-emerald-600 text-emerald-600 hover:bg-emerald-100 text-lg px-8 py-3 font-semibold transition-colors"
+          >
+            Ver Temáticas del Pasacalle
+          </Link>
+        </div>
+          </div>
+        </section>
+      </div>
 
       {/* Gallery Section */}
       {/* <section id="galeria" className="py-20">
@@ -475,7 +645,7 @@ export default function HomePage() {
                 </div>
                 <div>
                   <h3 className="text-lg font-bold">Ingeniería Ambiental</h3>
-                  <p className="text-emerald-300 text-sm">25° Aniversario</p>
+                  <p className="text-emerald-300 text-sm">17° Aniversario</p>
                 </div>
               </div>
               <p className="text-emerald-200">
@@ -532,7 +702,7 @@ export default function HomePage() {
 
           <div className="border-t border-emerald-800 mt-8 pt-8 text-center">
             <p className="text-emerald-300">
-              © 2025 Ingeniería Ambiental - 27° Aniversario. Todos los derechos
+              © 2025 Ingeniería Ambiental - 17° Aniversario. Todos los derechos
               reservados.
             </p>
           </div>
