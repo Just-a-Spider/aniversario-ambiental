@@ -116,119 +116,30 @@ export default function HomePage() {
     },
   ];
 
-  const pasacalleThemes = [];
-
-  const tiktokChallenges = [
+  const galleryObjects = [
     {
-      title: "Eco-retos virales",
-      description:
-        "Reta a otros a hacer acciones verdes como evitar plásticos o plantar un árbol.",
-      theme: "Viral / Participativo",
+      src: "/placeholder.svg?height=300&width=400",
+      alt: "Galería 1",
     },
     {
-      title: "Antes y después ambiental",
-      description:
-        "Muestra una recuperación ambiental en casa, escuela o barrio.",
-      theme: "Visual / Creativo",
+      src: "/placeholder.svg?height=300&width=400",
+      alt: "Galería 2",
     },
     {
-      title: "Eco-mitos desenmascarados",
-      description: "Derriba mitos comunes sobre reciclaje, energía o consumo.",
-      theme: "Educativo / Informativo",
+      src: "/placeholder.svg?height=300&width=400",
+      alt: "Galería 3",
     },
     {
-      title: "Guardianes del planeta",
-      description:
-        "Crea un personaje ficticio que protege algún elemento natural (agua, suelo, fauna, etc.).",
-      theme: "Creativo / Lúdico",
+      src: "/placeholder.svg?height=300&width=400",
+      alt: "Galería 4",
     },
     {
-      title: "Mi legado ambiental",
-      description: "Muestra lo que haces hoy para dejar un mundo mejor.",
-      theme: "Reflexivo / Personal",
+      src: "/placeholder.svg?height=300&width=400",
+      alt: "Galería 5",
     },
     {
-      title: "Tecnología verde",
-      description:
-        "Enseña cómo la ciencia o tecnología puede ayudar al ambiente.",
-      theme: "Educativo / Innovador",
-    },
-    {
-      title: "Ecofails cotidianos",
-      description: "Parodia o dramatiza malas prácticas ambientales con humor.",
-      theme: "Crítico / Humorístico",
-    },
-    {
-      title: "Un minuto por el futuro",
-      description:
-        "Mensaje libre sobre el ambiente, cambio climático o sostenibilidad.",
-      theme: "Libre / Impactante",
-    },
-    {
-      title: "EcoTips para el día a día",
-      description: "Consejos sencillos para una vida más sostenible.",
-      theme: "Práctico / Educativo",
-    },
-    {
-      title: "Reciclaje con estilo",
-      description: "Crea arte o productos útiles a partir de reciclaje.",
-      theme: "Manual / Creativo",
-    },
-    {
-      title: "Moda sostenible",
-      description:
-        "Enseña cómo vestir cuidando el planeta (ropa de segunda, reciclada, etc.).",
-      theme: "Estético / Consciente",
-    },
-    {
-      title: "Huertos urbanos o caseros",
-      description: "Muestra cómo cultivas tus alimentos o plantas desde casa.",
-      theme: "Verde / Práctico",
-    },
-    {
-      title: "Un mensaje desde la naturaleza",
-      description:
-        "Haz hablar a un río, árbol o animal con un mensaje de alerta o esperanza.",
-      theme: "Personificación / Ético",
-    },
-    {
-      title: "Mini documentales caseros",
-      description:
-        "Cuenta en 60s una historia real de daño o recuperación ambiental en tu entorno.",
-      theme: "Testimonial / Impacto",
-    },
-    {
-      title: "Eco-canción o eco-rap",
-      description: "Crea una canción, rap o poema sobre el ambiente.",
-      theme: "Musical / Expresivo",
-    },
-    {
-      title: "Día sin residuos",
-      description: "Muestra cómo vives un día completo sin generar basura.",
-      theme: "Reto / Consciente",
-    },
-    {
-      title: "Tu ecohistoria personal",
-      description:
-        "Cuenta cómo comenzó tu interés o compromiso con el ambiente.",
-      theme: "Personal / Inspirador",
-    },
-    {
-      title: "Fake News ambientales",
-      description: "Expón noticias falsas sobre medio ambiente y desmiéntelas.",
-      theme: "Crítico / Informativo",
-    },
-    {
-      title: "Ecoarte en TikTok",
-      description:
-        "Expón una obra de arte ecológico que hayas creado (escultura, pintura, etc.).",
-      theme: "Estético / Reflexivo",
-    },
-    {
-      title: "El futuro que no queremos",
-      description:
-        "Muestra un escenario ambiental negativo si no cambiamos nuestros hábitos.",
-      theme: "Ficción / Crítica",
+      src: "/placeholder.svg?height=300&width=400",
+      alt: "Galería 6",
     },
   ];
 
@@ -494,41 +405,41 @@ export default function HomePage() {
       <div className="flex flex-col md:flex-row">
         <section className="py-20 bg-white/80 backdrop-blur-sm md:flex-1">
           <div className="container mx-auto px-4">
-        <div className="text-center mb-0">
-          <h2 className="text-4xl font-bold text-emerald-900 mb-4">
-            Desafíos TikTok
-          </h2>
-          <p className="text-xl text-emerald-700 max-w-2xl mx-auto mb-8">
-            Participa en nuestros retos virales y muestra tu compromiso con el
-            medio ambiente.
-          </p>
-          <Link
-            href="/tiktok"
-            className="inline-flex items-center rounded-md justify-center border bg-emerald-50 border-emerald-600 text-emerald-600 hover:bg-emerald-100 text-lg px-8 py-3 font-semibold transition-colors"
-          >
-            Ir a los Desafíos TikTok
-          </Link>
-        </div>
+            <div className="text-center mb-0">
+              <h2 className="text-4xl font-bold text-emerald-900 mb-4">
+                Desafíos TikTok
+              </h2>
+              <p className="text-xl text-emerald-700 max-w-2xl mx-auto mb-8">
+                Participa en nuestros retos virales y muestra tu compromiso con
+                el medio ambiente.
+              </p>
+              <Link
+                href="/tiktok"
+                className="inline-flex items-center rounded-md justify-center border bg-emerald-50 border-emerald-600 text-emerald-600 hover:bg-emerald-100 text-lg px-8 py-3 font-semibold transition-colors"
+              >
+                Ir a los Desafíos TikTok
+              </Link>
+            </div>
           </div>
         </section>
 
         <section className="py-20 backdrop-blur-sm md:flex-1">
           <div className="container mx-auto px-4">
-        <div className="text-center mb-0">
-          <h2 className="text-4xl font-bold text-emerald-900 mb-4">
-            Temáticas del Pasacalle
-          </h2>
-          <p className="text-xl text-emerald-700 max-w-2xl mx-auto mb-8">
-            Participa en nuestro pasacalle con temáticas que promueven la
-            conciencia ambiental y el cuidado del planeta.
-          </p>
-          <Link
-            href="/pasacalle"
-            className="inline-flex items-center rounded-md justify-center border bg-emerald-50 border-emerald-600 text-emerald-600 hover:bg-emerald-100 text-lg px-8 py-3 font-semibold transition-colors"
-          >
-            Ver Temáticas del Pasacalle
-          </Link>
-        </div>
+            <div className="text-center mb-0">
+              <h2 className="text-4xl font-bold text-emerald-900 mb-4">
+                Temáticas del Pasacalle
+              </h2>
+              <p className="text-xl text-emerald-700 max-w-2xl mx-auto mb-8">
+                Participa en nuestro pasacalle con temáticas que promueven la
+                conciencia ambiental y el cuidado del planeta.
+              </p>
+              <Link
+                href="/pasacalle"
+                className="inline-flex items-center rounded-md justify-center border bg-emerald-50 border-emerald-600 text-emerald-600 hover:bg-emerald-100 text-lg px-8 py-3 font-semibold transition-colors"
+              >
+                Ver Temáticas del Pasacalle
+              </Link>
+            </div>
           </div>
         </section>
       </div>
@@ -546,24 +457,24 @@ export default function HomePage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {[1, 2, 3, 4, 5, 6].map((item) => (
-              <div
-                key={item}
+            {galleryObjects.map((item) => (
+                <div
+                key={item.src}
                 className="relative group overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-all duration-300"
-              >
+                >
                 <Image
-                  src={`/placeholder.svg?height=300&width=400`}
-                  alt={`Galería ${item}`}
+                  src={item.src}
+                  alt={item.alt}
                   width={400}
                   height={300}
                   className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-emerald-900/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
                   <p className="text-white p-4 font-medium">
-                    Momento especial {item}
+                  Momento especial {item.alt}
                   </p>
                 </div>
-              </div>
+                </div>
             ))}
           </div>
         </div>
