@@ -526,7 +526,7 @@ export default function HomePage() {
               <h4 className="text-lg font-semibold mb-4">Universidad</h4>
               <p className="text-emerald-200 mb-2">Facultad de Ingeniería</p>
               <p className="text-emerald-200 mb-2">Campus Central</p>
-              <p className="text-emerald-200">Ciudad, País</p>
+              <p className="text-emerald-200">La Esperanza, Huánuco</p>
             </div>
           </div>
 
