@@ -91,6 +91,15 @@ export default function HomePage() {
       location: "Calles céntricas de Huánuco",
       link: "placeholder",
     },
+    {
+      day: "Sabado 7",
+      title: "Ecoeficiencia y Gestión de Residuos Sólidos",
+      time: "10:00 AM - 12:30 PM",
+      description:
+        "Ponencia sobre ecoeficiencia y gestión de residuos sólidos en la región Huánuco",
+      speaker: "Edgar Martín Romero la Puente",
+      location: "Teatrín de la Unheval",
+    },
   ];
 
   const achievements = [

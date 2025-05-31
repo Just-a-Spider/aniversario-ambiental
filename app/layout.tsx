@@ -3,7 +3,7 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: 'Ingeniería Ambiental',
-  description: '25° Aniversario de la Carrera de Ingeniería Ambiental',
+  description: '17° Aniversario de la Carrera de Ingeniería Ambiental',
   generator: 'v0.dev',
 }
 
