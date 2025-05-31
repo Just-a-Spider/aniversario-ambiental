@@ -489,6 +489,8 @@ export default function HomePage() {
         </div>
       </section> */}
 
+      {/* Ghost */}
+
       {/* Contact Section */}
       <section id="contacto" className="py-20 bg-emerald-50">
         <div className="container mx-auto px-4">
